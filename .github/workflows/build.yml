@@ -25,7 +25,7 @@ jobs:
             throw "File CPP tidak ditemukan!"
           }
 
-          g++ $files[0].FullName -o krg-1.exe
+          g++ $files[0].FullName -o krg-1.exe -static -static-libgcc -static-libstdc++
 
           if ($LASTEXITCODE -ne 0) {
             throw "Compile gagal!"
